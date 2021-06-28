@@ -2,7 +2,7 @@
 
 Adding an image:
 
-1. Create article page `some_name_here.md`.
+1. Have an article page `some_name_here.md`.
 2. Add your image file to `source/images/some_name_here/FILENAME WITH EXTENSION`
 3. In your article write: `![image](/images/some_name_here/FILENAME WITH EXTENSION)`
 
