@@ -21,4 +21,4 @@ Downloadable file link:
 1. Have an article page `some_name_here.md`.
 2. Create new directory at `source/_static/files/some_name_here` if such directory doesn't exist yet.
 3. Add your file to `source/_static/files/some_name_here/FILENAME WITH EXTENSION`.
-4. In your article write: `<a download href="./_static/files/FILENAME WITH EXTENSION">LINK TEXT</a>`.
+4. In your article write: `<a download href="./_static/files/some_name_here/FILENAME WITH EXTENSION">LINK TEXT</a>`.
