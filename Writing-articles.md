@@ -1,5 +1,11 @@
 # Dynamic Data Attachment
 
+Adding an image:
+
+1. Create article page `some_name_here.md`.
+2. Add your image file to `source/images/some_name_here/FILENAME WITH EXTENSION`
+3. In your article write: `![image](/images/some_name_here/FILENAME WITH EXTENSION)`
+
 Adding a video:
 
 1. Add your: `mp4` file to `source/_static/files/`
