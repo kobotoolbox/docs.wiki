@@ -3,8 +3,9 @@
 Adding an image:
 
 1. Have an article page `some_name_here.md`.
-2. Add your image file to `source/images/some_name_here/FILENAME WITH EXTENSION`
-3. In your article write: `![image](/images/some_name_here/FILENAME WITH EXTENSION)`
+2. Create new directory at `source/images/some_name_here` if such directory doesn't exist yet.
+3. Add your image file to `source/images/some_name_here/FILENAME WITH EXTENSION`.
+4. In your article write: `![image](/images/some_name_here/FILENAME WITH EXTENSION)`.
 
 Adding a video:
 
