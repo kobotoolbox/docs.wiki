@@ -1,5 +1,7 @@
 # Dynamic Data Attachment
 
+Using files with spaces in name should be safe. If you encounter any issues please contact [@magicznyleszek](https://github.com/magicznyleszek) :)
+
 Adding an image:
 
 1. Have an article page `some_name_here.md`.
@@ -9,10 +11,14 @@ Adding an image:
 
 Adding a video:
 
-1. Add your: `mp4` file to `source/_static/files/`
-2. In your article write: `<video controls><source src="./_static/files/FILENAME WITH EXTENSION" type="video/mp4"></video>`
+1. Have an article page `some_name_here.md`.
+2. Create new directory at `source/_static/files/some_name_here` if such directory doesn't exist yet.
+3. Add your video file to `source/_static/files/some_name_here/FILENAME WITH EXTENSION` (`mp4` is prefered).
+4. In your article write: `<video controls><source src="./_static/files/some_name_here/FILENAME WITH EXTENSION" type="video/mp4"></video>`. Note: if you use other format than `mp4` you will need to update `type=` attribute accordingly.
 
 Downloadable file link:
 
-1. Add your file to `source/_static/files/`
-2. In your article write: `<a download href="./_static/files/FILENAME WITH EXTENSION">LINK TEXT</a>`
+1. Have an article page `some_name_here.md`.
+2. Create new directory at `source/_static/files/some_name_here` if such directory doesn't exist yet.
+3. Add your file to `source/_static/files/some_name_here/FILENAME WITH EXTENSION`.
+4. In your article write: `<a download href="./_static/files/FILENAME WITH EXTENSION">LINK TEXT</a>`.
