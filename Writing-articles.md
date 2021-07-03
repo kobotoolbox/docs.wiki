@@ -1,6 +1,6 @@
 # Dynamic Data Attachment
 
-Using files with spaces in name should be safe. If you encounter any issues please contact [@magicznyleszek](https://github.com/magicznyleszek) :)
+Using files with spaces in name is illegal - please use `_` or `-` to be safe. If you encounter any issues please contact [@magicznyleszek](https://github.com/magicznyleszek) :)
 
 Adding an image:
 
