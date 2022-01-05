@@ -133,3 +133,19 @@ Completing these 6 steps makes the article available at `support.kobotoolbox.org
 2. Create new directory at `source/_static/files/some_name_here` if such directory doesn't exist yet.
 3. Add your file to `source/_static/files/some_name_here/FILENAME WITH EXTENSION`.
 4. In your article write: `<a download href="./_static/files/some_name_here/FILENAME WITH EXTENSION">LINK TEXT</a>`.
+
+#### An icon from KPI interface
+
+Note: the available icons are coming from the production version. There is no way to use the `beta` icons, sorry.
+
+To use the icons, the simplest way is to:
+
+1. Open [icons list from support.kobotoolbox.org](https://support.kobotoolbox.org/_static/kpi-icons/k-icons.html)
+2. Copy a snippet
+3. Paste into your article :)
+
+If the icons list doesn't load up, the snippets code looks like this: `<i class="k-icon k-icon-ICON_NAME_GOES_HERE"></i>`, e.g.
+
+```html
+<i class="k-icon k-icon-template"></i>
+```
