@@ -12,6 +12,8 @@ Things you definitely need:
 
 ## General notes
 
+**Never edit files inside `_build/html` directory, as these are automatically generated from markdown files.**
+
 All the changes you make (every time you "Commit changes") on GitHub are reversible!
 
 After doing some changes, give GitHub a few minutes and then check out the live website if the changes are correct.
@@ -133,3 +135,19 @@ Completing these 6 steps makes the article available at `support.kobotoolbox.org
 2. Create new directory at `source/_static/files/some_name_here` if such directory doesn't exist yet.
 3. Add your file to `source/_static/files/some_name_here/FILENAME WITH EXTENSION`.
 4. In your article write: `<a download href="./_static/files/some_name_here/FILENAME WITH EXTENSION">LINK TEXT</a>`.
+
+#### Multi element note
+
+To add a "note" that works with any elements inside, please use `<section class="note>`, e.g.:
+
+```html
+<section class="note">
+    <h3>Test</h3>
+    <p>One ore more paragraphs.</p>
+    <p>One ore more paragraphs.</p>
+</section>
+```
+
+It will produce a blue rounded border surrounding the content inside.
+
+_NOTE_: Unfortunately you can't use markdown inside the `<section>`, please use only HTML tags.
